@@ -14,48 +14,33 @@ Only the executables are provided. Source code and models remain private.
 
 ### 🪟 Windows
 
-1. Download the file FHR_Risk_App-Windows.zip from the Releases or Artifacts section.
+1. Download the file FHR_Predictor_Windows.exe from the **Releases** section.
 
-2. Extract the ZIP file.
+2. Double click the EXE file to extract.
 
-3.Double-click on:  launch_app.exe
-
-4. Your default browser will automatically open the FHR Risk Predictor interface.
+3. Your default browser will automatically open the FHR Predictor interface.
 
 ### 🍎 macOS
 
-1. Download FHR_Risk_App-macOS.zip.
+1. Download FHR_Predictor_macOS.zip.
 
-2. Extract the ZIP file and double-click:
-   ```nginx
-   launch_app
+2. Double click the ZIP file to extract.
 
-4. If macOS shows a security warning:
-   Open System Settings → Privacy & Security
-   Click “Open Anyway”
+3. **First Launch:** Right-click (or Control-click) the app icon and select **Open**.
 
+4. If a security warning appears, click **Open** again. (If blocked, go to *System Settings > Privacy & Security* and click "Open Anyway").
+   
 5. The application will open automatically in your browser.
 
-### 🐧 Linux
+### 🐧 Linux & Advanced Users For Linux users or developers: Linux version available upon request
 
-1. Download FHR_Risk_App-Linux.zip.
-
-2. Extract and run:
-   ```bash
-   ./launch_app
-
-4. Open your browser at:
-   ```arduino
-   http://localhost:8501
 ## ⚠️ Notes and Data Privacy
 
-No patient data is transmitted, stored, or logged.
+The application runs in the **background**; wait 5-10 seconds for the browser to open.
 
-The tool runs entirely **offline**, ensuring full compliance with GDPR.
-
-Do not include any directly identifiable patient data (e.g., name, ID, birthdate).
-
-The results should not replace clinical judgment.
+- **Offline operation:** The tool runs entirely locally; no patient data is transmitted or stored, ensuring full GDPR compliance.
+- **Identifiable Data:** Do not input names or IDs. Use the tool only for clinical estimation.
+- **Clinical Judgment:** This AI tool is for decision support and does not replace professional medical evaluation.
 
 ## 🧾 Reference
 
