@@ -37,7 +37,7 @@ Only the executables are provided. Source code and models remain private.
 
 ## Installation and Usage
 
-To download the application, navigate to the [**Releases**](./Releases) section on the right side of this page and select the version compatible with your OS.
+To download the application, navigate to the [**Releases**](https://github.com/mannuccilucia/FHR_Risk_App_Releases/releases) section on the right side of this page and select the version compatible with your OS.
 
 ### Windows
 
