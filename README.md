@@ -44,8 +44,10 @@ To download the application, navigate to the [**Releases**](https://github.com/m
 1. Download the file FHR_Predictor_Windows.exe from the **Releases** section.
 
 2. Double click the EXE file to extract.
+   
+3. If "Windows Defender" or "SmartScreen" blocks the app, click **"More info"** and then **"Run anyway"**.
 
-3. Your default browser will automatically open the FHR Predictor interface.
+4. Your default browser will automatically open the FHR Predictor interface.
 
 ### macOS
 
