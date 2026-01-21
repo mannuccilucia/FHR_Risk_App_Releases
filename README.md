@@ -49,7 +49,7 @@ To download the application, navigate to the [**Releases**](https://github.com/m
 
 ### macOS
 
-1. Download FHR_Predictor_macOS.zip.
+1. Download FHR_Predictor_macOS.zip from the **Releases** section.
 
 2. Double click the ZIP file to extract.
 
