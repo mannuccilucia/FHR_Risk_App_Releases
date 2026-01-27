@@ -29,7 +29,7 @@
 
 This application estimates the probability of Functional High Risk (FHR) at baseline in newly diagnosed patients, using a calibrated logistic regression model derived from clinical and laboratory parameters.
 
-It is a **standalone tool** — no installation or external servers required.
+It is a **standalone tool** — no external servers required.
 All computations are executed locally on your device.
 Only the executables are provided. Source code and models remain private.
 
@@ -76,7 +76,7 @@ The application runs in the **background**. Please allow a few seconds for the l
 ## Reference
 If you use this tool in your clinical research or practice, please cite it as:
 
-[Insert citation]
+>[Insert citation]
 
 Contact: l.mannucci@staff.univpm.it
 
@@ -84,13 +84,15 @@ Contact: l.mannucci@staff.univpm.it
 
 ## License
 
-This work is licensed under a **Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)**.
+This work is licensed under:
+* **Software Code:** MIT Lincense
+* **Trained Models:** Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)
 
-* **Share:** Copy and redistribute the material in any medium or format.
-* **Adapt:** Remix, transform, and build upon the material.
-* **Attribution:** Give appropriate credit and indicate if changes were made.
-* **NonCommercial:** You may not use the material for commercial purposes.
+This dual licens allows:
+- Free use of the software in clinical and reseach settings
+- Modification and improvements to the code
+- Protection of the trained models for non commercial-use.
 
-[Full License Text](https://creativecommons.org/licenses/by-nc/4.0/)
+[Dual License Text](https://github.com/mannuccilucia/LICENSE))
 
 © 2025 Lucia Mannucci, Università Politecnica delle Marche
