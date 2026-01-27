@@ -93,6 +93,6 @@ This dual licens allows:
 - Modification and improvements to the code
 - Protection of the trained models for non commercial-use.
 
-[Dual License Text](https://github.com/mannuccilucia/LICENSE))
+[Dual License Text](https://github.com/mannuccilucia/FHR-Predictor/blob/main/LICENSE))
 
 © 2025 Lucia Mannucci, Università Politecnica delle Marche
