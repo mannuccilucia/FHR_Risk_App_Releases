@@ -24,7 +24,7 @@ No! Everything is bundled in the app. Just download and run.
 
 ### Why can't I open the app on macOS?
 
-macOS blocks apps from "unidentified developers." You must **right-click → Open** the first time. See macOS Installation Guide in [(README.md)] for details.
+macOS blocks apps from "unidentified developers." You must **right-click → Open** the first time. See [**README.md**](https://github.com/mannuccilucia/FHR-Predictor) for details.
 
 ### Can I move the app after installing?
 
