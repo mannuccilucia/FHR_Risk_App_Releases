@@ -4,7 +4,10 @@
 
 ### What is FHR Predictor?
 
-FHR Predictor is a standalone application that uses machine learning (logistic regression) to predict Functional High-Risk (FHR) status in Multiple Myeloma patients. It's designed for healthcare professionals and runs completely offline.
+FHR Predictor is a standalone application that uses machine learning (logistic regression) to predict Functional High-Risk (FHR) status in Multiple Myeloma patients. It's designed for healthcare professionals and runs completely offline. 
+
+**For full methodology and clinical validation, see out pubblication:**
+>[cite]
 
 ### Is it free?
 
@@ -88,7 +91,13 @@ Technical logs (no patient data) are stored in `~/.fhr_predictor/` for troublesh
 
 ### What model does it use?
 
-Logistic regression trained on Multiple Myeloma patient data.
+Logistic regression as described in out publication.
+
+**See the Methods section of our articles for:**
+- Training cohort details
+- Feature selection process
+- Model development
+- Cross-validation approach
 
 ### Why does the app stay running after I close the browser?
 
@@ -110,10 +119,6 @@ Manually open your browser and go to `http://localhost:8501`
 
 Another instance is running. Close it first, or the app will use the next available port.
 
-### Predictions seem incorrect
-
-Ensure all input data is accurate and complete. The model requires specific clinical parameters. 
-
 ---
 
 ## Clinical Questions
@@ -122,9 +127,16 @@ Ensure all input data is accurate and complete. The model requires specific clin
 
 FHR Predictor is a decision support tool, not a replacement for clinical judgment.
 
+### How accurate is the prediction?
+
+**See the Results section of our article for:**
+- AUC-ROC performance metrics
+- Sensitivity and specificity
+- Calibration curves
+
 ### What clinical data is needed?
 
-Clinical data required are Hemoglobin (g/dL), LDH (U/L), Albumin (g/dL), Platelet count (x10³/mm³), Age (years), Performance Status (0–4), Cytogenetic Risk (FISH), ISS Stage, Renal Insufficiency at Onset.
+Clinical data required are Hemoglobin (g/dL), LDH (U/L), Albumin (g/dL), Platelet count (x10³/mm³), Age (years), Performance Status (0–4), Cytogenetic Risk (FISH), ISS Stage, Renal Insufficiency at Onset (Y/N).
 
 ---
 
