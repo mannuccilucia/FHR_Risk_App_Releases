@@ -53,23 +53,23 @@ To download the application, navigate to the [**Releases**](https://github.com/m
 
 1. Download FHR_Predictor_macOS.zip from the **Releases** section.
 
-2. Double click the ZIP file to extract.
+2. macOS automatically unzips downloaded files. If not: double-click "FHR_Predictor.zip". You'll see a file called **FHR Predictor.app**
 
 3. **First Launch:** Right-click (or Control-click) the app icon and select **Open**.
 
 4. If a security warning appears, click **Open** again. (If blocked, go to *System Settings > Privacy & Security* and click "Open Anyway").
    
-5. The application will open automatically in your browser.
+5. Wait 5-10 seconds, the application will open automatically in your browser.
 
 ### Linux & Advanced Users For Linux users or developers
 
-The source code and requirements are available for manual setup.
+The source code and requirements are available upon request.
 
 ## Notes and Data Privacy
 
 The application runs in the **background**. Please allow a few seconds for the local server to start.
 
-- **Offline operation:** The tool runs entirely locally; no patient data is transmitted or stored, ensuring full GDPR compliance.
+- **Offline operation:** The tool runs entirely locally; no patient data is transmitted or stored, ensuring full GDPR/HIPAA compliance.
 - **Identifiable Data:** Do not input names or IDs. Use the tool only for clinical estimation.
 - **Clinical Judgment:** This AI tool is for decision support and does not replace professional medical evaluation.
 
