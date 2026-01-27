@@ -1,0 +1,66 @@
+DUAL LICENSE
+
+This project is dual-licensed:
+
+1. SOFTWARE CODE (MIT License)
+2. SCIENTIFIC CONTENT (CC BY-NC 4.0)
+
+═══════════════════════════════════════════════════════════════════
+MIT LICENSE (for software code)
+═══════════════════════════════════════════════════════════════════
+
+Copyright (c) 2026 [Lucia Mannucci]
+
+Permission is hereby granted, free of charge, to any person obtaining 
+a copy of this software and associated documentation files (the 
+"Software"), to deal in the Software without restriction, including 
+without limitation the rights to use, copy, modify, merge, publish, 
+distribute, sublicense, and/or sell copies of the Software, and to 
+permit persons to whom the Software is furnished to do so, subject 
+to the following conditions:
+
+The above copyright notice and this permission notice shall be 
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, 
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF 
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. 
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY 
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, 
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE 
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+═══════════════════════════════════════════════════════════════════
+CC BY-NC 4.0 (for model weights and scientific content)
+═══════════════════════════════════════════════════════════════════
+
+The trained model weights (files in models/ directory) and scientific 
+methodology are licensed under Creative Commons Attribution-
+NonCommercial 4.0 International (CC BY-NC 4.0).
+
+This means:
+- You can use the models for research and non-commercial purposes
+- You must give appropriate credit
+- Commercial use requires separate permission
+
+Full license: https://creativecommons.org/licenses/by-nc/4.0/
+
+═══════════════════════════════════════════════════════════════════
+MEDICAL DISCLAIMER
+═══════════════════════════════════════════════════════════════════
+
+This software is provided for research and clinical decision support 
+purposes only. It should not be used as the sole basis for medical 
+decisions. Always consult with qualified healthcare professionals.
+
+═══════════════════════════════════════════════════════════════════
+CITATION REQUIREMENT
+═══════════════════════════════════════════════════════════════════
+
+If you use this software in your work, you MUST cite:
+
+[Your Article Citation]
+[DOI]
+
+This citation requirement applies to both commercial and non-commercial 
+use of the software.
