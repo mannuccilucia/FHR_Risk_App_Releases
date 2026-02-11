@@ -111,6 +111,8 @@ The application runs in the **background**. Please allow a few seconds for the l
 - **Identifiable Data:** Do not input names or IDs. Use the tool only for clinical estimation.
 - **Clinical Judgment:** This AI tool is for decision support and does not replace professional medical evaluation.
 
+---
+
 ## Reference
 If you use this tool in your clinical research or practice, please cite it as:
 
