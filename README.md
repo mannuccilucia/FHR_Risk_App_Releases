@@ -116,7 +116,21 @@ If you use this tool in your clinical research or practice, please cite it as:
 
 >[Insert citation]
 
-Contact: l.mannucci@staff.univpm.it
+---
+
+## Documentation
+
+For detailed information:
+- [**How to Use**](docs/USAGE.md) - Step-by-step clinical guide
+- [**FAQ**](docs/FAQ.md) - Frequently Asked Questions
+- [**Troubleshooting**](docs/TROUBLESHOOTING.md) - Common issues and solutions
+- [**Technical Details**](docs/TECHNICAL.md) - For developers and researchers
+
+---
+
+## Support
+
+- **Email:** l.mannucci@staff.univpm.it
 
 ---
 
