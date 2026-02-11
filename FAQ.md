@@ -27,7 +27,14 @@ No! Everything is bundled in the app. Just download and run.
 
 ### Why can't I open the app on macOS?
 
-macOS blocks apps from "unidentified developers." You must **right-click → Open** the first time. See [**README.md**](https://github.com/mannuccilucia/FHR-Predictor) for details.
+macOS blocks apps from "unidentified developers." You must **right-click → Open** the first time. See [**README.md**](https://github.com/mannuccilucia/FHR-Predictor/README.md#-installation) for detailed steps.
+
+## Which macOS version should I download?
+
+- **Intel Mac** (2020 and older): Download the **Intel** version
+- **Apple Silicon** (M1/M2/M3/M4) : Download the **ARM** version
+
+To check: Apple menu → About This Mac → Look at "Chip" or "Processor"
 
 ### Can I move the app after installing?
 
@@ -39,7 +46,8 @@ Download the new version and replace the old app file. Your workflow doesn't cha
 
 ### How do I uninstall?
 
-Just drag the app to Trash and empty it. No other files are installed (except optional logs in `~/.fhr_predictor/`).
+**Windows:** Delete the EXE file  
+**macOS:** Drag the app to Trash
 
 ---
 
@@ -81,10 +89,6 @@ The app itself doesn't transmit data, making it suitable for CDPR/HIPAA environm
 
 No. No usage data, analytics, or telemetry is collected.
 
-### Where are logs stored?
-
-Technical logs (no patient data) are stored in `~/.fhr_predictor/` for troubleshooting. You can delete this folder anytime.
-
 ---
 
 ## Technical Questions
@@ -99,6 +103,13 @@ Logistic regression as described in out publication.
 - Model development
 - Cross-validation approach
 
+### How accurate is the prediction?
+
+**See the Results section of our article for:**
+- AUC-ROC performance metrics
+- Sensitivity and specificity
+- Calibration curves
+
 ### Why does the app stay running after I close the browser?
 
 This is normal background behavior. The app runs quietly in the background. To completely quit, use Activity Monitor (macOS) or Task Manager (Windows).
@@ -110,6 +121,16 @@ Default is 8501. If occupied, it automatically tries 8502-8510.
 ---
 
 ## Troubleshooting
+
+### macOS: "Cannot verify... update software"
+
+This is **normal** for the first launch! You need to right-click → Open **TWICE**. See [macOS Installation](../README.md#macos) for step-by-step guide.
+
+The "update software" message is misleading - your Mac is fine!
+
+### Windows: SmartScreen blocks the app
+
+Click "More info" → "Run anyway". This is normal for apps without Microsoft's certificate.
 
 ### Browser doesn't open automatically
 
@@ -125,18 +146,27 @@ Another instance is running. Close it first, or the app will use the next availa
 
 ### Should I use this for clinical decisions?
 
-FHR Predictor is a decision support tool, not a replacement for clinical judgment.
+FHR Predictor is a ***decision support tool***, not a replacement for clinical judgment.
 
-### How accurate is the prediction?
-
-**See the Results section of our article for:**
-- AUC-ROC performance metrics
-- Sensitivity and specificity
-- Calibration curves
 
 ### What clinical data is needed?
 
-Clinical data required are Hemoglobin (g/dL), LDH (U/L), Albumin (g/dL), Platelet count (x10³/mm³), Age (years), Performance Status (0–4), Cytogenetic Risk (FISH), ISS Stage, Renal Insufficiency at Onset (Y/N).
+The model requires 9 parameters:
+1. Hemoglobin (g/dL)
+2. LDH (U/L)
+3. Albumin (g/dL)
+4. Platelet count (×10³/mm³)
+5. Age (years)
+6. Performance Status (ECOG 0-4)
+7. Cytogenetic Risk (FISH)
+8. ISS Stage (I/II/III)
+9. Renal Insufficiency at Onset (Y/N)
+
+**For detailed variable definitions, see our publication.**
+
+### How should I interpret the risk score?
+
+See the Results and Discussion sections of our publication for guidance on risk stratification and clinical decision-making.
 
 ---
 
@@ -150,11 +180,10 @@ Not currently planned. The offline nature is a key privacy feature.
 
 ## Still Have Questions?
 
-- 💬 [GitHub Discussions](https://github.com/YOUR-USERNAME/FHR-Predictor/discussions)
+- 💬 [GitHub Discussions](https://github.com/mannuccilucia/FHR-Predictor/discussions)
 - 📧 Email: l.mannucci@staff.univpm.it
-- 🐛 [Report Issues](https://github.com/YOUR-USERNAME/FHR-Predictor/issues)
+- 🐛 [Report Issues](https://github.com/mannuccilucia/FHR-Predictor/issues)
 
 ---
 
-**Can't find your answer? Ask in [Discussions](https://github.com/YOUR-USERNAME/FHR-Predictor/discussions)!**
-EOF
+**Can't find your answer? Ask in [Discussions](https://github.com/mannuccilucia/FHR-Predictor/discussions)!**
