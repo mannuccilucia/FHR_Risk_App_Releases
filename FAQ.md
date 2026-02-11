@@ -6,9 +6,6 @@
 
 FHR Predictor is a standalone application that uses machine learning (logistic regression) to predict Functional High-Risk (FHR) status in Multiple Myeloma patients. It's designed for healthcare professionals and runs completely offline. 
 
-**For full methodology and clinical validation, see out pubblication:**
->[cite]
-
 ### Is it free?
 
 Yes, FHR Predictor is free and open-source software.
@@ -28,6 +25,7 @@ No! Everything is bundled in the app. Just download and run.
 ### Why can't I open the app on macOS?
 
 macOS blocks apps from "unidentified developers." You must **right-click → Open** the first time. See [**README.md**](https://github.com/mannuccilucia/FHR-Predictor/README.md#-installation) for detailed steps.
+The "update software" message is misleading - your Mac is fine!
 
 ## Which macOS version should I download?
 
@@ -35,6 +33,10 @@ macOS blocks apps from "unidentified developers." You must **right-click → Ope
 - **Apple Silicon** (M1/M2/M3/M4) : Download the **ARM** version
 
 To check: Apple menu → About This Mac → Look at "Chip" or "Processor"
+
+## Windows: SmartScreen blocks the app 
+
+Click "More info" → "Run anyway". Normal for free software.
 
 ### Can I move the app after installing?
 
@@ -56,10 +58,6 @@ Download the new version and replace the old app file. Your workflow doesn't cha
 ### Where do I enter patient data?
 
 After launching, the app opens in your browser. Enter data in the web form that appears.
-
-### Is patient data saved?
-
-No. Data is only used for the current prediction and is not stored anywhere.
 
 ### Can I process multiple patients?
 
@@ -85,6 +83,10 @@ No. Absolutely nothing is sent over the internet. All processing is local.
 
 The app itself doesn't transmit data, making it suitable for CDPR/HIPAA environments. However, you're responsible for ensuring your overall workflow complies with regulations.
 
+### Is patient data saved?
+
+No. Data is only used for the current prediction and is not stored anywhere.
+
 ### Does the app collect analytics or telemetry?
 
 No. No usage data, analytics, or telemetry is collected.
@@ -95,7 +97,7 @@ No. No usage data, analytics, or telemetry is collected.
 
 ### What model does it use?
 
-Logistic regression as described in out publication.
+Logistic regression as described in our publication.
 
 **See the Methods section of our articles for:**
 - Training cohort details
@@ -122,16 +124,6 @@ Default is 8501. If occupied, it automatically tries 8502-8510.
 
 ## Troubleshooting
 
-### macOS: "Cannot verify... update software"
-
-This is **normal** for the first launch! You need to right-click → Open **TWICE**. See [macOS Installation](../README.md#macos) for step-by-step guide.
-
-The "update software" message is misleading - your Mac is fine!
-
-### Windows: SmartScreen blocks the app
-
-Click "More info" → "Run anyway". This is normal for apps without Microsoft's certificate.
-
 ### Browser doesn't open automatically
 
 Manually open your browser and go to `http://localhost:8501`
@@ -147,7 +139,6 @@ Another instance is running. Close it first, or the app will use the next availa
 ### Should I use this for clinical decisions?
 
 FHR Predictor is a ***decision support tool***, not a replacement for clinical judgment.
-
 
 ### What clinical data is needed?
 
