@@ -1,0 +1,29 @@
+# Build artifacts
+build/
+dist/
+*.app
+*.exe
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+*.spec
+
+# Scripts
+*.sh
+*.bat
+*.vbs
+
+# Code
+*.py
+models/
+
+# Logs
+*.log
+.fhr_predictor/
+
+# OS
+.DS_Store
+Thumbs.db
