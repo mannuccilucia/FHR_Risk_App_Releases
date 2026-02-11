@@ -88,7 +88,7 @@ macOS will ask you to confirm **twice** for apps without Apple's certificate. Th
    - **Right-click** on `FHR Predictor.app` again → **"Open"**
    - Now you'll see: *"Are you sure you want to open it?"*
    - Click **"Open"**
-   - ✅ **The app will open!**
+   - **The app will open!**
 
 6. **Wait 5-10 seconds** - your browser will open automatically
 
