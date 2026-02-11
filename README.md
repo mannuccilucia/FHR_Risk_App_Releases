@@ -8,16 +8,16 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/tuo-username/tuo-repo">
-    <img src="https://img.shields.io/badge/Status-Production%20Ready-green" alt="Dev Status">
+  <a href="https://github.com/mannuccilucia/FHR-Predictor">
+    <img src="https://img.shields.io/badge/Status-Production%20Ready-green" alt="Status">
   </a>
-  <a href="#-how-to-use-the-application">
+  <a href="#-installationn">
     <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-blue" alt="Platform">
   </a>
-  <a href="https://creativecommons.org/licenses/by-nc/4.0/">
-    <img src="https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey" alt="License">
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT%20%2B%20CC--BY--NC-lightgrey" alt="License">
   </a>
-  <a href="#-notes-and-data-privacy">
+  <a href="#-privacy--compliance">
     <img src="https://img.shields.io/badge/GDPR-Compliant%20(Offline)-orange" alt="Compliance">
   </a>
 </p>
@@ -27,7 +27,7 @@
 
 ## 🔹 Clinical and Laboratory–Based Early Risk Estimation Tool
 
-This application estimates the probability of Functional High Risk (FHR) at baseline in newly diagnosed patients, using a calibrated logistic regression model derived from clinical and laboratory parameters.
+This application estimates the probability of **Functional High Risk (FHR)** at baseline in newly diagnosed patients, using a calibrated logistic regression model derived from clinical and laboratory parameters.
 
 It is a **standalone tool** — no external servers required.
 All computations are executed locally on your device.
@@ -35,41 +35,79 @@ Only the executables are provided. Source code and models remain private.
 
 ---
 
-## Installation and Usage
+## Download
 
-To download the application, navigate to the [**Releases**](https://github.com/mannuccilucia/FHR_Risk_App_Releases/releases) section on the right side of this page and select the version compatible with your OS.
+Go to [**Releases**](https://github.com/mannuccilucia/FHR-Predictor/releases) section (on the right side of this page) and select the version compatible with your Operating System.
+
+| Platform | Download | Requirements |
+|----------|----------|--------------|
+| **Windows** | `FHR_Predictor_Windows.exe` | Windows 10 or later |
+| **macOS (Intel)** | `FHR_Predictor_macOS_X86.zip` | Intel-based Mac, macOS 10.13+ |
+| **macOS (Apple Silicon)** | `FHR_Predictor_macOS_ARM64.zip` | M1/M2/M3/M4 Mac, macOS 11.0+ |
+
+**FAQ**: Which macOS version do I need? 
+1. Click the Apple menu → **About This Mac**
+2. Look at **Chip** or **Processor**:
+   - Says **Apple M1/M2/M3/M4** → Download **ARM** version
+   - Says **Intel Core i5/i7/i9** → Download **X86** version
+  
+## Installation
 
 ### Windows
 
-1. Download the file FHR_Predictor_Windows.exe from the **Releases** section.
+1. Download FHR_Predictor_Windows.exe from [Releases](https://github.com/mannuccilucia/FHR-Predictor/releases)
 
-2. Double click the EXE file to extract.
+2. **Double click** the EXE file to extract
    
-3. If "Windows Defender" or "SmartScreen" blocks the app, click **"More info"** and then **"Run anyway"**.
+3. If "Windows Defender" or "SmartScreen" blocks the app, click **"More info"** and then **"Run anyway"**. *This is normal for apps without Microsoft's code signing certificate* 
 
-4. Your default browser will automatically open the FHR Predictor interface.
+4. **Wait 5-10 seconds** - your browser will open automatically
+
+5. **Done!** Start using FHR Predictor
 
 ### macOS
 
-1. Download FHR_Predictor_macOS.zip from the **Releases** section.
+#### IMPORTANT: First Launch Requires TWO Confirmations
+macOS will ask you to confirm **twice** for apps without Apple's certificate. This is **normal** and expected for free/open-source software.
 
-2. macOS automatically unzips downloaded files. If not: double-click "FHR_Predictor.zip". You'll see a file called **FHR Predictor.app**
+1. Download the appropriate ZIP file from [Releases](https://github.com/mannuccilucia/FHR-Predictor/releases):
+   - Intel Mac →  `FHR_Predictor_macOS_X86.zip`
+   - Apple Silicon  →  `FHR_Predictor_macOS_ARM.zip`
 
-3. **First Launch:** Right-click (or Control-click) the app icon and select **Open**.
+3. macOS automatically unzips downloaded files. If not: double-click "FHR_Predictor.zip".
+   You'll see a file called **FHR Predictor.app**
 
-4. If a security warning appears, click **Open** again. (If blocked, go to *System Settings > Privacy & Security* and click "Open Anyway").
-   
-5. Wait 5-10 seconds, the application will open automatically in your browser.
+4. **FIRST Attempt:**
+   - **Right-click** (or Control+Click) on `FHR Predictor.app`
+   - Select **"Open"**
+   - You'll see: *"Apple cannot verify... malware... update software"*
+   - **This is normal!** The app won't open yet.
+   - *The "update software" message is misleading - ignore it!*
 
-### Linux & Advanced Users For Linux users or developers
+5. **SECOND Attempt** (immediately after):
+   - **Right-click** on `FHR Predictor.app` again → **"Open"**
+   - Now you'll see: *"Are you sure you want to open it?"*
+   - Click **"Open"**
+   - ✅ **The app will open!**
+
+6. **Wait 5-10 seconds** - your browser will open automatically
+
+7. **Done!** Future launches: just double-click normally
+
+### Linux & Advanced Users 
 
 The source code and requirements are available upon request.
 
 ## Notes and Data Privacy
 
 The application runs in the **background**. Please allow a few seconds for the local server to start.
+- **100% Offline** - No internet connection required
+- **No data transmission** - All computation is local
+- **No data storage** - Patient data is never saved
+- **No telemetry** - No usage tracking or analytics
+- **GDPR/HIPAA friendly** - Suitable for clinical use
 
-- **Offline operation:** The tool runs entirely locally; no patient data is transmitted or stored, ensuring full GDPR/HIPAA compliance.
+***Important:***
 - **Identifiable Data:** Do not input names or IDs. Use the tool only for clinical estimation.
 - **Clinical Judgment:** This AI tool is for decision support and does not replace professional medical evaluation.
 
@@ -85,8 +123,8 @@ Contact: l.mannucci@staff.univpm.it
 ## License
 
 This work is licensed under:
-* **Software Code:** MIT Lincense
-* **Trained Models:** Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)
+- **Software Code:** [MIT License](LICENSE)
+- **Trained Models:** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
 
 This dual licens allows:
 - Free use of the software in clinical and reseach settings
