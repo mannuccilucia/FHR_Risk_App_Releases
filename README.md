@@ -75,24 +75,22 @@ macOS will ask you to confirm **twice** for apps without Apple's certificate. Th
    - Apple Silicon  →  `FHR_Predictor_macOS_ARM.zip`
 
 3. macOS automatically unzips downloaded files. If not: double-click "FHR_Predictor.zip".
-   You'll see a file called **FHR Predictor.app**
 
 4. **FIRST Attempt:**
-   - **Right-click** (or Control+Click) on `FHR Predictor.app`
+   - **Right-click** (or Control+Click) on the file `Run_Mac.command` (for Silicon) or `Run_Mac_Intel.command` (for Intel)
    - Select **"Open"**
    - You'll see: *"Apple cannot verify... malware... update software"*
    - **This is normal!** The app won't open yet.
+   - Click **"Open""** (or go to *"System Settings > Privacy & Security"* and click **"Open Anyway"**).
    - *The "update software" message is misleading - ignore it!*
 
-5. **SECOND Attempt** (immediately after):
-   - **Right-click** on `FHR Predictor.app` again → **"Open"**
-   - Now you'll see: *"Are you sure you want to open it?"*
-   - Click **"Open"**
-   - **The app will open!**
+5. **Terminal window**: A terminal window will open:
+   - *Silicon*: The app starts immediately.
+   - *Intel*: The first launch will download necessary libraries (requires internet). Wait 2-3 minutes.
 
-6. **Wait 5-10 seconds** - your browser will open automatically
+7. **Wait 5-10 seconds** - your browser will open automatically
 
-7. **Done!** Future launches: just double-click normally
+8. **Done!** Future launches: just double-click normally. **Note**: Do not close the Terminal window while using the app. You can minimize it, but closing it will stop the predictor.
 
 ### Linux & Advanced Users 
 
