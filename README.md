@@ -41,7 +41,7 @@ Go to [**Releases**](https://github.com/mannuccilucia/FHR-Predictor/releases) se
 
 | Platform | Download | Requirements |
 |----------|----------|--------------|
-| **Windows** | `FHR_Predictor_Windows.exe` | Windows 10 or later |
+| **Windows** | `FHR_Predictor_Windows_Setup.exe` | Windows 10 or later |
 | **macOS (Intel)** | `FHR_Predictor_macOS_X86.zip` | Intel-based Mac, macOS 10.13+ |
 | **macOS (Apple Silicon)** | `FHR_Predictor_macOS_ARM64.zip` | M1/M2/M3/M4 Mac, macOS 11.0+ |
 
