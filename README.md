@@ -92,6 +92,13 @@ macOS will ask you to confirm **twice** for apps without Apple's certificate. Th
 
 8. **Done!** Future launches: just double-click normally. **Note**: Do not close the Terminal window while using the app. You can minimize it, but closing it will stop the predictor.
 
+**Troubleshooting for Hospital PCs**:
+If the IT system blocks the application:
+1. Move the entire folder to your Desktop or Documents folder (avoid running it from the Downloads folder).
+2. If Windows SmartScreen appears, click "More info" and then "Run anyway".
+If the issue persists, your IT department may need to whitelist the application (the app does not require admin rights and runs entirely locally).
+
+
 ### Linux & Advanced Users 
 
 The source code and requirements are available upon request.
