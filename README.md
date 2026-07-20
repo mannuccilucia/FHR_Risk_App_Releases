@@ -55,9 +55,9 @@ Go to [**Releases**](https://github.com/mannuccilucia/FHR-Predictor/releases) se
 
 ### Windows
 
-1. Download FHR_Predictor_Windows.exe from [Releases](https://github.com/mannuccilucia/FHR-Predictor/releases)
+1. Download FHR_Predictor_Windows.zip from [Releases](https://github.com/mannuccilucia/FHR-Predictor/releases)
 
-2. **Double click** the EXE file to extract
+2. **Double click** the ZIP file to extract
    
 3. If "Windows Defender" or "SmartScreen" blocks the app, click **"More info"** and then **"Run anyway"**. *This is normal for apps without Microsoft's code signing certificate* 
 
