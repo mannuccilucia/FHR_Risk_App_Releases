@@ -57,13 +57,15 @@ Go to [**Releases**](https://github.com/mannuccilucia/FHR-Predictor/releases) se
 
 1. Download FHR_Predictor_Windows.zip from [Releases](https://github.com/mannuccilucia/FHR-Predictor/releases)
 
-2. **Unpack** the ZIP file to extract
+2. **Extract the ZIP file**: Right-click on the downloaded file and select "Extract All...". Choose your Desktop or Documents folder as the destination.
+
+3. **Launch**: Open the extracted folder and double-click the FHR Predictor file. 
    
-3. If "Windows Defender" or "SmartScreen" blocks the app, click **"More info"** and then **"Run anyway"**. *This is normal for apps without Microsoft's code signing certificate* 
+4. If "Windows Defender" or "SmartScreen" blocks the app, click **"More info"** and then **"Run anyway"**. *This is normal for apps without Microsoft's code signing certificate* 
 
-4. **Wait 5-10 seconds** - your browser will open automatically
+5. **Wait 5-10 seconds** - your browser will open automatically
 
-5. **Done!** Start using FHR Predictor
+6. **Done!** Start using FHR Predictor
 
 ### macOS
 
