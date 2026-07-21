@@ -59,7 +59,7 @@ Go to [**Releases**](https://github.com/mannuccilucia/FHR-Predictor/releases) se
 
 2. **Extract the ZIP file**: Right-click on the downloaded file and select "Extract All...". Choose your Desktop or Documents folder as the destination.
 
-3. **Launch**: Open the extracted folder and double-click the FHR Predictor file. 
+3. **Launch**: Open the extracted folder and double-click the FHR Predictor file (FHR app.cmd). 
    
 4. If "Windows Defender" or "SmartScreen" blocks the app, click **"More info"** and then **"Run anyway"**. *This is normal for apps without Microsoft's code signing certificate* 
 
